@@ -1,16 +1,11 @@
-# ClinicCraft Client Finder — 2026-11-30
+# ClinicCraft Client Finder — 2026-12-01
 
 > Automated discovery only. These are unverified search results, not confirmed clients or guaranteed-open jobs.
 > Verify the original post, budget, date, eligibility, and payment terms before applying. No messages or applications are sent automatically.
 
-**Results:** 1 unique links
+**Results:** 0 unique links
 
-## 1. [I replaced PowerPoint with Gemini Notebook to generate accurate slide decks from my own notes - Android Police](https://news.google.com/rss/articles/CBMitgFBVV95cUxQRTRoemJlbHBmNk1lRTFvTHpDYXdyVDVMMGZqM2RwYlk3T0daTTFERUh1SXhiYWdyT3RuNm1QMzRwOUlnMzM1akd4UFBKa0Y0UnhEekRObXF6SkZlbnJwQmdpZ05odGlEZnZYVjNoTEd5N2dtbk5ocEIxZ2ZzbnpVbFhjdVZWNVhBQ3dfLW9OTmhyUnRGNVpxNFdsN0FxTmtZQV9TOHpWakZ6dXZvZ2x0dTl5cTczUQ?oc=5)
-- **Feed:** Google News: presentation / PowerPoint hiring
-- **Date:** 2026-11-23
-- **Snippet:** <a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQRTRoemJlbHBmNk1lRTFvTHpDYXdyVDVMMGZqM2RwYlk3T0daTTFERUh1SXhiYWdyT3RuNm1QMzRwOUlnMzM1akd4UFBKa0Y0UnhEekRObXF6SkZlbnJwQmdpZ05odGlEZnZYVjNoTEd5N2dtbk5ocEIxZ2ZzbnpVbFhjdVZWNVhBQ3dfLW9OTmhyUnRGNVpxNFdsN0FxTmtZQV9TOHpWakZ6dXZvZ2x0dTl5cTczUQ?oc=5" target="_blank">I replaced PowerPoint with Gemini Notebook to generate accurate slide decks from my own notes</a> <font color="#6f6f6f">Android Police</font>
-- **Status:** Unverified — open the original listing and confirm it is still accepting applicants.
-- **Next step:** Check fit and payment terms; then send a personalised pitch manually.
+No matching results were found in the feeds today. This does not mean no jobs exist; RSS coverage is limited.
 
 ## Feed errors
 Some feeds could not be read today:
